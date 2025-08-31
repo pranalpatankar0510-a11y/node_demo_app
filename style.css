@@ -2,4 +2,9 @@ h1{
     color: "red";
     background-color: "black";
     border: 1px solid black;
+     border: 2x solid yellow;
+}
+
+h2{
+   color : "black";
 }
